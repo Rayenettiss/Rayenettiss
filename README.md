@@ -34,6 +34,27 @@ Technical lead on a multi-country WooCommerce store: custom plugins and shortcod
 - **Freelance Developer**, Demarky — Dec 2025 to Feb 2026
 - **Developer Intern**, Edtrust — Aug 2025 to Jan 2026
 
-### Tools I use most
+### Skills
 
-Python, TypeScript, PHP, Java, C · Next.js, React, Angular, NestJS, FastAPI · PostgreSQL, MySQL, Redis, Prisma · Docker, Azure, Google Cloud, Cloudflare · WordPress/WooCommerce · n8n
+| Area | |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, PHP, Java, C, C++, SQL, PL/SQL, HTML, CSS |
+| AI and data | Multi-agent systems (AutoGen), RAG pipelines, vector search (Qdrant, pgvector), Azure OpenAI, Vertex AI, Pandas, NumPy, scikit-learn, Matplotlib, Power BI |
+| Frontend | Next.js, React, Angular, Tailwind CSS, Bootstrap, GSAP, Three.js |
+| Backend | NestJS, FastAPI, Node.js, Express, Celery, Socket.io, REST APIs |
+| Databases | PostgreSQL, MySQL, Oracle, MongoDB, Redis, Supabase, Prisma |
+| CMS and e-commerce | WordPress, WooCommerce, Divi, WPML, custom plugin and theme development |
+| Automation | n8n, Gmail API, MCP |
+| Cloud and DevOps | Docker, Linux VPS administration, Azure, Google Cloud, AWS, Cloudflare, Vercel, Git |
+| Design | Figma, Adobe Illustrator, Canva |
+| Project management | Scrum, Jira, Notion, writing specifications (cahiers des charges) and cost estimates |
+
+### Education
+
+- **Software Engineering**, currently in progress
+- **Cycle Préparatoire Intégré (MI track)**, FST, ranked 25th of 200
+- **Baccalauréat Informatique**, Lycée 2 Mars Ghomrassen, 2024, Mention Très Bien
+
+### Also
+
+Member of ATIA (Tunisian Association for Artificial Intelligence). I do competitive programming.
