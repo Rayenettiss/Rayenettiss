@@ -16,10 +16,6 @@ AutoGen, Azure OpenAI, FastAPI, Celery, Redis, PostgreSQL/pgvector, Next.js
 A multimodal retrieval system that tells you whether to buy a product now, wait, or skip it, based on what you're looking for and what you can actually afford.
 Vertex AI, Qdrant, FastAPI
 
-**Optima OS**
-An internal ERP for Optima Junior Entreprise covering projects, sales, marketing and recruitment, with role-based access and real-time boards.
-Turborepo, Next.js, NestJS, PostgreSQL, Prisma, Redis, Socket.io
-
 **[Ksour Trails](https://github.com/Rayenettiss/ksour-trails)**
 A platform for heritage circuits in southern Tunisia that connects travellers with local guides.
 Angular, REST API, Docker
