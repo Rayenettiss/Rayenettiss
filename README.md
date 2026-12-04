@@ -2,8 +2,6 @@
 
 Software engineering student based in Tataouine, Tunisia. I build full-stack web applications and AI systems, mostly multi-agent setups and retrieval pipelines, and I lead project delivery at Optima Junior Entreprise.
 
-I'm currently looking for an AI or software engineering internship.
-
 [LinkedIn](https://www.linkedin.com/in/ettiss-mohamedrayen) · [Email](mailto:ettissmohamedrayen123@gmail.com)
 
 ### Selected work
@@ -19,6 +17,14 @@ Vertex AI, Qdrant, FastAPI
 **[Ksour Trails](https://github.com/Rayenettiss/ksour-trails)**
 A platform for heritage circuits in southern Tunisia that connects travellers with local guides.
 Angular, REST API, Docker
+
+**JOIN Optima** (Optima Junior Entreprise, sole developer, private repo)
+A full rewrite of Optima's recruitment platform, moving it from Symfony to Next.js. It handles the whole recruitment cycle for candidates, recruiters and admins: recruitment sessions, a dynamic pre-registration form builder with conditional fields, email verification and Google sign-in, interviews and evaluation. Deployed on a hardened VPS with Docker and GitHub Actions.
+Next.js, TypeScript, PostgreSQL, Prisma, NextAuth, Tailwind, Docker
+
+**Optima website redesign** (Optima Junior Entreprise, contributor, private repo)
+The new Optima Junior Entreprise website, rebuilt from WordPress to Next.js, with an admin panel for content, a project cost estimator and a security-audited API. I handled deployment on our VPS, restructured the codebase and cleaned up legacy assets.
+Next.js, TypeScript, MongoDB, Docker, Caddy
 
 **Client e-commerce work**
 Technical lead on a multi-country WooCommerce store: custom plugins and shortcodes, a WPML multisite setup, and performance fixes. Also specified an n8n and FastAPI pipeline that turns B2B order emails into WooCommerce orders.
